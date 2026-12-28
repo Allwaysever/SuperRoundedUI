@@ -27,13 +27,37 @@
   font-display: swap;
 }
 
-/* ===== Font Faces (Material Symbols Rounded via CDN Sendiri) ===== */
+/* ===== Font Faces (Material Symbols via CDN Sendiri) ===== */
 @font-face {
   font-family: 'Material Symbols Rounded';
   font-style: normal;
   font-weight: 400; /* Variable font, satu file untuk semua weight */
   font-display: swap;
-  src: url('__CDN_BASE__/fonts/MaterialSymbolsRounded.woff2') format('woff2');
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-rounded.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Outlined';
+  font-style: normal;
+  font-weight: 400; /* Variable font, satu file untuk semua weight */
+  font-display: swap;
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-outlined.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Sharp';
+  font-style: normal;
+  font-weight: 400; /* Variable font, satu file untuk semua weight */
+  font-display: swap;
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-sharp.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Subset';
+  font-style: normal;
+  font-weight: 400; /* Variable font, satu file untuk semua weight */
+  font-display: swap;
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-subset.woff2') format('woff2');
 }
 
 /* ===== Box Model Reset ===== */

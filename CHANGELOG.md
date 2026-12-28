@@ -13,7 +13,21 @@ _Nothing yet._
 
 ---
 
-## [3.1.0 & 3.1.1] - 2026-11-19
+## [Unreleased 3.2.0] - 2026-12-28
+
+### Added
+- **More Material Symbols** — Penambahan file `MaterialSymbols-sharp.woff2; MaterialSymbols-outlined.woff2; MaterialSymbols-subset.woff2` ke folder `fonts/`
+- **New font classes** — Penambahan class `.material-symbols-sharp; .material-symbols-subset; .material-symbols-outlined` di `srui-utilities.css`.
+- **New Family** — Penambahan font family `Material Symbols Outlined; Material Symbols Sharp; Material Symbols Subset` di `srui-base.css`
+
+### Changed
+- **Updated Font** — Update font `MaterialSymbols-rounded` dengan ukuran yang lebih besar dan lebih lengkap (font diambil dari beerCSS CDN)
+
+Pembaruan ini masih dalam pengembangan. Belum sepenuhnya di eksekusi.
+
+---
+
+## [3.1.0 and 3.1.1] - 2026-11-19
 
 ### Added
 - **Self-hosted Material Symbols Rounded** — File `MaterialSymbolsRounded.woff2` ditambahkan ke folder `fonts/`.
@@ -56,6 +70,7 @@ Rilis pertama di bawah **Business Source License 1.1**. Sekaligus migrasi dari d
 
 ---
 
-[Unreleased]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.1.0...HEAD
-[3.1.0]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.0.0...v3.1.0
+[Unreleased]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.1.1...HEAD
+[Unreleased 3.2.0]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.1.1...HEAD
+[3.1.0 and 3.1.1]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.0.0...v3.1.1
 [3.0.0]: https://github.com/Allwaysever/SuperRoundedUI/releases/tag/v3.0.0

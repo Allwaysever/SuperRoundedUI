@@ -1,5 +1,5 @@
 /*!
- * SuperRoundedUI (SRUI) v3.1.1
+ * SuperRoundedUI (SRUI) v3.2.0
  * (c) 2025-2026 Allwaysever Projects
  * Licensed under Business Source License 1.1
  * https://github.com/Allwaysever/SuperRoundedUI/blob/main/LICENSE
@@ -14,7 +14,7 @@
 /* ===== Font Faces (Outfit via CDN) ===== */
 @font-face {
   font-family: 'Outfit';
-  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/fonts/Outfit-Regular.ttf') format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/Outfit-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -22,7 +22,7 @@
 
 @font-face {
   font-family: 'Outfit';
-  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/fonts/Outfit-Medium.ttf') format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/Outfit-Medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -30,19 +30,43 @@
 
 @font-face {
   font-family: 'Outfit';
-  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/fonts/Outfit-Bold.ttf') format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/Outfit-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
-/* ===== Font Faces (Material Symbols Rounded via CDN Sendiri) ===== */
+/* ===== Font Faces (Material Symbols via CDN Sendiri) ===== */
 @font-face {
   font-family: 'Material Symbols Rounded';
   font-style: normal;
   font-weight: 400; /* Variable font, satu file untuk semua weight */
   font-display: swap;
-  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/fonts/MaterialSymbolsRounded.woff2') format('woff2');
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/MaterialSymbols-rounded.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Outlined';
+  font-style: normal;
+  font-weight: 400; /* Variable font, satu file untuk semua weight */
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/MaterialSymbols-outlined.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Sharp';
+  font-style: normal;
+  font-weight: 400; /* Variable font, satu file untuk semua weight */
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/MaterialSymbols-sharp.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Material Symbols Subset';
+  font-style: normal;
+  font-weight: 400; /* Variable font, satu file untuk semua weight */
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/fonts/MaterialSymbols-subset.woff2') format('woff2');
 }
 
 /* ===== Box Model Reset ===== */
@@ -288,6 +312,54 @@ svg {
 /* ===== Material Symbols Rounded Utility ===== */
 .material-symbols-rounded {
   font-family: 'Material Symbols Rounded';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  
+  /* ===== Material Symbols Rounded Utility ===== */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  
+  /* ===== Material Symbols Rounded Utility ===== */
+.material-symbols-subset {
+  font-family: 'Material Symbols Subset';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  
+  /* ===== Material Symbols Rounded Utility ===== */
+.material-symbols-sharp {
+  font-family: 'Material Symbols Sharp';
   font-weight: normal;
   font-style: normal;
   font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
