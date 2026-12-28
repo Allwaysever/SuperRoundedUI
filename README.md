@@ -12,7 +12,7 @@ SuperRoundedUI is a pure-CSS design system created by Allwaysever that combines 
 - **Super rounded corners** — Consistent border-radius from 12px to 25px
 - **GlassLayer effects** — Soft transparency with backdrop blur
 - **Micro-bounce interactions** — Scale-based press & hover effects
-- **Iconography ready** — Self-hosted Material Symbols Rounded (WOFF2) + Font Awesome Brands
+- **Iconography ready** — Self-hosted Material Symbols dalam 4 varian: Rounded, Outlined, Sharp, Subset (WOFF2) + Font Awesome Brands
 - **Accessibility first** — AAA contrast ratio compliance
 - **Fully customizable** — Via CSS custom properties
 
@@ -23,10 +23,10 @@ SuperRoundedUI is a pure-CSS design system created by Allwaysever that combines 
 #### CDN (Recommended)
 
 ```html
-<!-- SRUI Bundle (Includes Outfit & Material Symbols Rounded) -->
+<!-- SRUI Bundle (Includes Outfit & Material Symbols: Rounded, Outlined, Sharp, Subset) -->
 <link
   rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/dist/srui.min.css"
+  href="https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/dist/srui.min.css"
 />
 
 <!-- Brand Logos: Font Awesome Brands (optional) -->
@@ -36,7 +36,7 @@ SuperRoundedUI is a pure-CSS design system created by Allwaysever that combines 
 />
 ```
 
-> ⚠️ **Production:** Selalu pin ke versi exact (`@3.1.1`). Jangan pakai `@latest` di produksi.
+> ⚠️ **Production:** Selalu pin ke versi exact (`@3.2.0`). Jangan pakai `@latest` di produksi.
 
 #### Basic Usage
 
@@ -60,11 +60,11 @@ SRUI di-distribute sebagai **single bundle** via jsDelivr.
 
 | Environment | URL |
 | --- | --- |
-| **Production** (pinned) | `https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/dist/srui.min.css` |
+| **Production** (pinned) | `https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/dist/srui.min.css` |
 | **Development** (latest) | `https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@latest/dist/srui.min.css` |
-| **Debug** (unminified) | `https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/dist/srui.css` |
+| **Debug** (unminified) | `https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/dist/srui.css` |
 
-Font Outfit dan Material Symbols Rounded otomatis di-load dari bundle. Tidak perlu setup tambahan.
+Font Outfit dan Material Symbols (4 varian) otomatis di-declare dari bundle. Browser hanya mengunduh file font untuk varian yang benar-benar kamu gunakan di halaman, jadi tidak ada biaya download ekstra untuk varian yang tidak dipakai. Tidak perlu setup tambahan.
 
 **Aturan versioning:**
 
@@ -111,13 +111,16 @@ Hasil build ada di `dist/`. Load `dist/srui.css` (unminified) untuk debugging.
 | `.srui-icon-sm` / `-md` / `-lg` | Icon sizing utilities |
 | `.srui-icon-touch` | 44×44px minimum touch target |
 | `.sr-only` | Screen-reader-only content |
-| `.material-symbols-rounded` | Icon rendering (ligatures) |
+| `.material-symbols-rounded` | Icon rendering (ligatures) — varian membulat, default SRUI |
+| `.material-symbols-outlined` | Icon rendering (ligatures) — varian garis standar |
+| `.material-symbols-sharp` | Icon rendering (ligatures) — varian sudut tajam |
+| `.material-symbols-subset` | Icon rendering (ligatures) — subset ringan dari BeerCSS (~2KB) |
 
 ---
 
 ### 🎯 Iconography
 
-- **UI Icons:** Material Symbols Rounded (Self-hosted via SRUI CDN)
+- **UI Icons:** Material Symbols — 4 varian self-hosted via SRUI CDN: `rounded` (default), `outlined`, `sharp`, `subset`. Pilih **satu** varian per proyek agar konsisten.
 - **Brand Logos:** Font Awesome Brands ONLY (`brands.min.css`)
 - **Sizes:** 16px (inline), 20px (buttons), 24px (decorative)
 - **Touch target:** Minimum 44×44px
@@ -183,6 +186,7 @@ Pastikan bobot 400, 500, 700 tersedia dan `font-display: swap` digunakan.
 
 - ❌ Light theme or light color variables
 - ❌ Full Font Awesome library (use `brands.min.css` only)
+- ❌ Mencampur lebih dari satu varian Material Symbols dalam satu halaman/proyek
 - ❌ Changing `--srui-background`, `--srui-text`, or `--srui-card` to light colors
 - ❌ Removing shadow or using radius less than `--srui-radius-sm` on interactive elements
 - ❌ Moving shadow on press effects

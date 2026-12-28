@@ -1,6 +1,6 @@
 # SuperRoundedUI (SRUI) Design Guidelines
 
-**Versi 3.1 – Self-Hosted Iconography**  
+**Versi 3.2 – Multi-Varian Material Symbols**  
 **Oleh:** Tim Kreatif Allwaysever  
 **© 2025-2026 Allwaysever Project: SRUI**
 
@@ -155,9 +155,9 @@ Semua nilai SRUI disimpan sebagai *custom properties* di `:root`. Ini memungkink
 
 ---
 
-## 4. Tipografi: Outfit + Material Symbols Rounded
+## 4. Tipografi: Outfit + Material Symbols (4 Varian)
 
-Font utama **Outfit** memberikan karakter geometris yang bersih, modern, dan ramah. Font ikon **Material Symbols Rounded** memberikan estetika yang selaras. Keduanya **di-host mandiri via jsDelivr** dan otomatis di-load oleh bundle SRUI.
+Font utama **Outfit** memberikan karakter geometris yang bersih, modern, dan ramah. Font ikon **Material Symbols** tersedia dalam 4 varian self-hosted: **Rounded** (default SRUI), **Outlined**, **Sharp**, dan **Subset** (file ringan hasil subsetting dari BeerCSS CDN). Keempatnya otomatis di-load oleh bundle SRUI via jsDelivr.
 
 `@font-face` di bawah ini **auto-generated** saat build. Placeholder `__CDN_BASE__` di `src/srui-base.css` akan diganti dengan URL CDN sesuai versi di `package.json`. Jangan hardcode manual di source.
 
@@ -175,7 +175,24 @@ Font utama **Outfit** memberikan karakter geometris yang bersih, modern, dan ram
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('__CDN_BASE__/fonts/MaterialSymbolsRounded.woff2') format('woff2');
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-rounded.woff2') format('woff2');
+}
+
+/* Varian lain di-declare dengan pola identik: */
+@font-face {
+  font-family: 'Material Symbols Outlined';
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-outlined.woff2') format('woff2');
+  /* ... */
+}
+@font-face {
+  font-family: 'Material Symbols Sharp';
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-sharp.woff2') format('woff2');
+  /* ... */
+}
+@font-face {
+  font-family: 'Material Symbols Subset';
+  src: url('__CDN_BASE__/fonts/MaterialSymbols-subset.woff2') format('woff2');
+  /* ... */
 }
 ```
 
@@ -351,7 +368,11 @@ Untuk indikator loading gunakan kelas terpisah yang memutar ikon – tetap murni
 
 ## 8. Ikonografi: Self-Hosted Material Symbols + Font Awesome Brands
 
-SRUI secara resmi mengadopsi Material Symbols dari Google sebagai ikon sistem utama, dengan varian Rounded (opsz, wght, FILL, GRAD) untuk selaras dengan estetika sudut membulat. **File font WOFF2 kini di-host mandiri di repositori SRUI** untuk performa, privasi, dan konsistensi versi.
+SRUI secara resmi mengadopsi Material Symbols dari Google sebagai ikon sistem utama, dalam **4 varian self-hosted**: `Rounded` (default — selaras dengan estetika sudut membulat SRUI), `Outlined`, `Sharp`, dan `Subset` (file ringan ±2KB hasil subsetting dari BeerCSS CDN). Keempat varian mendukung axis variabel (opsz, wght, FILL, GRAD) kecuali Subset yang merupakan font statis. **File font WOFF2 di-host mandiri di repositori SRUI** untuk performa, privasi, dan konsistensi versi.
+
+**Aturan penting:** pilih **satu** varian per proyek/halaman. Browser hanya mengunduh file font varian yang benar-benar dipakai (`font-display: swap` + lazy loading bawaan browser), jadi mendeklarasikan 4 varian sekaligus tidak membebani pengguna yang hanya memakai satu.
+
+Class utilitas yang tersedia di `srui-utilities.css`: `.material-symbols-rounded`, `.material-symbols-outlined`, `.material-symbols-sharp`, `.material-symbols-subset`.
 
 Untuk logo merek (brand) seperti GitHub, Twitter/X, atau Instagram, gunakan Font Awesome Brands terpisah. Hindari memuat full Font Awesome. Ikon akan mewarisi warna teks induk.
 
@@ -386,6 +407,16 @@ Ikon dekoratif harus diberi `aria-hidden="true"`. Ikon yang berdiri sendiri haru
   <i class="fab fa-github srui-icon-lg" aria-hidden="true"></i>
 </a>
 ```
+
+**Varian lain** — cukup ganti nama class-nya, markup tetap identik:
+
+```html
+<span class="material-symbols-outlined srui-icon-md" aria-hidden="true">favorite</span>
+<span class="material-symbols-sharp srui-icon-md" aria-hidden="true">bolt</span>
+<span class="material-symbols-subset srui-icon-md" aria-hidden="true">home</span>
+```
+
+> ⚠️ **Subset hanya berisi ikon populer** (file ±2KB dari BeerCSS). Jika sebuah ligatur tidak muncul dengan `.material-symbols-subset`, kemungkinan ikon tersebut tidak termasuk dalam subset — fallback ke varian penuh (`rounded`/`outlined`/`sharp`).
 
 ---
 
@@ -453,7 +484,7 @@ Pastikan bobot 400, 500, 700 tersedia dan `font-display: swap` digunakan.
   <!-- SRUI Bundle via CDN (Sudah termasuk Outfit & Material Symbols) -->
   <link
     rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.1.1/dist/srui.min.css"
+    href="https://cdn.jsdelivr.net/gh/Allwaysever/SuperRoundedUI@3.2.0/dist/srui.min.css"
   />
 
   <!-- Logo Brand: Font Awesome Brands ONLY -->
