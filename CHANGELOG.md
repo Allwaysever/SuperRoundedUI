@@ -13,17 +13,21 @@ _Nothing yet._
 
 ---
 
-## [Unreleased 3.2.0] - 2026-12-28
+## [3.2.0] - 2026-12-28
 
 ### Added
-- **More Material Symbols** — Penambahan file `MaterialSymbols-sharp.woff2; MaterialSymbols-outlined.woff2; MaterialSymbols-subset.woff2` ke folder `fonts/`
-- **New font classes** — Penambahan class `.material-symbols-sharp; .material-symbols-subset; .material-symbols-outlined` di `srui-utilities.css`.
-- **New Family** — Penambahan font family `Material Symbols Outlined; Material Symbols Sharp; Material Symbols Subset` di `srui-base.css`
+- **More Material Symbols** — Penambahan file font `MaterialSymbols-sharp.woff2`, `MaterialSymbols-outlined.woff2`, dan `MaterialSymbols-subset.woff2` (±2KB, hasil subsetting) ke folder `fonts/`. Seluruh file varian diambil dari BeerCSS CDN.
+- **New Font Classes** — Class `.material-symbols-outlined`, `.material-symbols-sharp`, dan `.material-symbols-subset` di `srui-utilities.css`, dengan properti dasar (ligature, variable settings, dsb.) di-share lewat selector group agar DRY.
+- **New @font-face Families** — Deklarasi `Material Symbols Outlined`, `Material Symbols Sharp`, dan `Material Symbols Subset` di `srui-base.css` (mengikuti pola Rounded: `font-display: swap` + placeholder `__CDN_BASE__`).
 
 ### Changed
-- **Updated Font** — Update font `MaterialSymbols-rounded` dengan ukuran yang lebih besar dan lebih lengkap (font diambil dari beerCSS CDN)
+- **Updated Rounded Font** — `MaterialSymbols-rounded.woff2` diganti dengan build yang lebih lengkap dari BeerCSS CDN.
+- **Naming Konsisten** — Semua file font Material memakai pola `MaterialSymbols-<varian>.woff2` (perhatikan: berbeda dari nama lama `MaterialSymbolsRounded.woff2` di v3.1.x).
+- **Dokumentasi** — `README.md` dan `GUIDELINES.md` diperbarui: tabel class ikon, panduan pemilihan satu varian per proyek, contoh markup varian baru, dan catatan keterbatasan subset.
 
-Pembaruan ini masih dalam pengembangan. Belum sepenuhnya di eksekusi.
+### Notes
+- Browser hanya mengunduh font varian yang benar-benar dipakai di halaman, jadi 4 deklarasi `@font-face` tidak menambah payload bagi pengguna yang tetap memakai Rounded.
+- **Rekomendasi:** gunakan **satu** varian Material Symbols per proyek. Varian `subset` hanya berisi ikon populer — fallback ke varian penuh jika ligatur tidak tersedia.
 
 ---
 
@@ -70,7 +74,7 @@ Rilis pertama di bawah **Business Source License 1.1**. Sekaligus migrasi dari d
 
 ---
 
-[Unreleased]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.1.1...HEAD
-[Unreleased 3.2.0]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.1.1...HEAD
+[Unreleased]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.2.0...HEAD
+[3.2.0]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.1.1...v3.2.0
 [3.1.0 and 3.1.1]: https://github.com/Allwaysever/SuperRoundedUI/compare/v3.0.0...v3.1.1
 [3.0.0]: https://github.com/Allwaysever/SuperRoundedUI/releases/tag/v3.0.0
