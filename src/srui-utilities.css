@@ -112,57 +112,11 @@
   border: 0;
 }
 
-/* ===== Material Symbols Rounded Utility ===== */
-.material-symbols-rounded {
-  font-family: 'Material Symbols Rounded';
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: 'liga';
-  -webkit-font-smoothing: antialiased;
-  
-  /* ===== Material Symbols Rounded Utility ===== */
-.material-symbols-outlined {
-  font-family: 'Material Symbols Outlined';
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: 'liga';
-  -webkit-font-smoothing: antialiased;
-  
-  /* ===== Material Symbols Rounded Utility ===== */
-.material-symbols-subset {
-  font-family: 'Material Symbols Subset';
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
-  display: inline-block;
-  white-space: nowrap;
-  word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: 'liga';
-  -webkit-font-smoothing: antialiased;
-  
-  /* ===== Material Symbols Rounded Utility ===== */
+/* ===== Material Symbols Utilities (Rounded / Outlined / Subset / Sharp) ===== */
+.material-symbols-rounded,
+.material-symbols-outlined,
+.material-symbols-subset,
 .material-symbols-sharp {
-  font-family: 'Material Symbols Sharp';
   font-weight: normal;
   font-style: normal;
   font-size: 24px; /* Ukuran default, bisa di-override dengan .srui-icon-sm/md/lg */
@@ -173,7 +127,7 @@
   white-space: nowrap;
   word-wrap: normal;
   direction: ltr;
-  -webkit-font-feature-settings: 'liga';
+  font-feature-settings: 'liga';
   -webkit-font-smoothing: antialiased;
 
   /* Variable font axes (opsional, bisa diatur per komponen) */
@@ -182,4 +136,20 @@
     'wght' 400,
     'GRAD' 0,
     'opsz' 24;
+}
+
+.material-symbols-rounded {
+  font-family: 'Material Symbols Rounded';
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+}
+
+.material-symbols-subset {
+  font-family: 'Material Symbols Subset';
+}
+
+.material-symbols-sharp {
+  font-family: 'Material Symbols Sharp';
 }
